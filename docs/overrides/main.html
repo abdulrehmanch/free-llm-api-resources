@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block extrahead %}
+  {% if page %}
+  <!-- Open Graph -->
+  <meta property="og:title" content="{{ page.title | e }}" />
+  <meta property="og:description" content="{{ page.meta.description | default(config.site_description) | e }}" />
+  <meta property="og:url" content="{{ page.canonical_url }}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="{{ config.extra.og_image }}" />
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{{ page.title | e }}" />
+  <meta name="twitter:description" content="{{ page.meta.description | default(config.site_description) | e }}" />
+  <meta name="twitter:image" content="{{ config.extra.og_image }}" />
+  <!-- Canonical -->
+  <link rel="canonical" href="{{ page.canonical_url }}" />
+  {% endif %}
+{% endblock %}

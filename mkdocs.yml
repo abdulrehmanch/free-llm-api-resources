@@ -1,10 +1,11 @@
 site_name: Free LLM API Resources
 site_description: A comprehensive list of services providing free access or credits towards API-based LLM usage
 site_author: Free LLM API Resources Contributors
-site_url: https://free-llm-api-resources.github.io
+site_url: https://llmapis.geosoftsolution.com
 
 theme:
   name: material
+  custom_dir: docs/overrides
   palette:
     # Light mode
     - media: "(prefers-color-scheme: light)"
@@ -44,11 +45,20 @@ markdown_extensions:
   - attr_list
   - md_in_html
 
+plugins:
+  - search
+  - material/meta
+  - material/social
+
+hooks:
+  - docs/overrides/hooks/jsonld_hook.py
+
 nav:
   - Home: index.md
   - About: about.md
 
 extra:
+  og_image: https://llmapis.geosoftsolution.com/assets/images/og-image.png
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/yourusername/free-llm-api-resources

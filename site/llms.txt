@@ -1,0 +1,13 @@
+# Free LLM API Resources
+
+> A curated list of services providing free access or trial credits for API-based LLM usage, including rate limits and available models.
+
+## Pages
+
+- [Home](https://llmapis.geosoftsolution.com/) — Full provider list with rate limits and models
+- [About](https://llmapis.geosoftsolution.com/about/) — Project background and contributing guide
+
+## Provider Categories
+
+- [Free Providers](https://llmapis.geosoftsolution.com/#free-providers) — Providers with no-cost API access
+- [Providers with Trial Credits](https://llmapis.geosoftsolution.com/#providers-with-trial-credits) — Providers offering sign-up credits

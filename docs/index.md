@@ -1,3 +1,8 @@
+---
+description: "Curated list of free LLM API providers with rate limits and AI models. Access OpenRouter, Google AI Studio, Groq, and more at no cost."
+keywords: "free LLM API, rate limits, AI models, free API, LLM providers, OpenRouter, Google AI Studio, Groq, Cerebras, Cloudflare Workers AI"
+---
+
 # Free LLM API resources
 
 This lists various services that provide free access or credits towards API-based LLM usage.
@@ -302,7 +307,7 @@ Extremely restrictive input/output token limits.
 
 
 
-## Providers with trial credits
+## Providers with Trial Credits
 
 ### [Fireworks](https://fireworks.ai/)
 
